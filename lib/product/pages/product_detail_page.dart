@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:product_api/widgets/custom_image.dart';
-import '../models/product_model.dart';
-import '../core/extensions/num_extensions.dart';
-import '../core/constants/app_paddings.dart';
-import '../core/constants/app_colors.dart';
-import '../core/constants/app_text_styles.dart';
+import 'package:product_api/product/widgets/custom_image.dart';
+import '../../data/models/product_model.dart';
+import '../../core/extensions/num_extensions.dart';
+import '../../core/constants/app_paddings.dart';
+import '../../core/constants/app_colors.dart';
+import '../../core/constants/app_text_styles.dart';
 
 class ProductDetailPage extends StatefulWidget {
   final ProductModel product;

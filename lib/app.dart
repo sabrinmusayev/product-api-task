@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:product_api/core/router/pager.dart';
 import 'core/constants/app_colors.dart'; 
-import 'pages/products_page.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
           centerTitle: true,
         ),
       ),
-      home: const ProductsPage(),
+      home: Pager.products,
     );
   }
 }
